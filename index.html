@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motion Graphics Tool</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <div id="app">
+    <div class="main-layout">
+      <div class="canvas-area">
+        <canvas id="main-canvas" width="1920" height="1080"></canvas>
+      </div>
+      
+      <div id="properties-panel" class="properties-panel hidden">
+        <div class="panel-header">
+          <h3>Properties</h3>
+          <button class="close-btn" id="close-panel">×</button>
+        </div>
+        <div class="panel-tabs">
+          <button class="tab-btn active" data-tab="properties">Properties</button>
+          <button class="tab-btn" data-tab="effects">Effects</button>
+          <button class="tab-btn" data-tab="export">Export</button>
+        </div>
+        <div class="panel-content">
+          <div id="properties-tab" class="tab-content active">
+            <div id="properties-content">
+              <p class="placeholder">Select an element to edit properties</p>
+            </div>
+          </div>
+          <div id="effects-tab" class="tab-content">
+            <div class="effects-section">
+              <h4>Presets</h4>
+              <div class="preset-grid">
+                <button class="preset-btn" data-preset="fade-in">Fade In</button>
+                <button class="preset-btn" data-preset="slide-up">Slide Up</button>
+                <button class="preset-btn" data-preset="typewriter">Typewriter</button>
+                <button class="preset-btn" data-preset="bounce">Bounce</button>
+                <button class="preset-btn" data-preset="wave">Wave</button>
+                <button class="preset-btn" data-preset="zoom-rotate">Zoom & Rotate</button>
+                <button class="preset-btn" data-preset="pulse">Pulse</button>
+                <button class="preset-btn" data-preset="glitch">Glitch</button>
+                <button class="preset-btn" data-preset="elastic-pop">Elastic Pop</button>
+                <button class="preset-btn" data-preset="unfold">Unfold</button>
+              </div>
+            </div>
+            <div class="effects-section">
+              <h4>Add Elements</h4>
+              <button id="add-text-btn" class="tool-btn full-width">Add Text</button>
+              <button id="add-shape-btn" class="tool-btn full-width">Add Shape</button>
+            </div>
+          </div>
+          <div id="export-tab" class="tab-content">
+            <div class="export-section">
+              <h4>Video Export</h4>
+              <label class="property-label">Format</label>
+              <select id="export-format" class="property-input">
+                <option value="webm">WebM</option>
+                <option value="mp4">MP4</option>
+              </select>
+              <label class="property-label">Quality</label>
+              <input type="range" id="export-quality" min="0.1" max="1" step="0.1" value="0.8" class="property-input">
+              <button id="export-video-btn" class="tool-btn full-width primary">Export Video</button>
+              
+              <h4>Other Formats</h4>
+              <button id="export-frames-btn" class="tool-btn full-width">Export Frames (PNG)</button>
+              <button id="export-gif-btn" class="tool-btn full-width">Export GIF</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="timeline-container">
+      <div class="timeline-controls">
+        <button id="play-btn" class="control-btn">▶</button>
+        <button id="pause-btn" class="control-btn">⏸</button>
+        <button id="stop-btn" class="control-btn">⏹</button>
+        <div class="time-display-container">
+          <span id="time-display" class="time-display">0:00.00 / 0:10.00</span>
+        </div>
+        <div class="timeline-tools">
+          <button id="zoom-in-btn" class="zoom-btn">+</button>
+          <button id="zoom-out-btn" class="zoom-btn">-</button>
+          <button id="fit-timeline-btn" class="zoom-btn">⟷</button>
+        </div>
+      </div>
+      
+      <div class="timeline-workspace">
+        <div class="timeline-layers">
+          <div class="timeline-header">
+            <div class="layer-labels"></div>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-ruler" id="timeline-ruler"></div>
+            <div class="timeline-playhead" id="timeline-playhead"></div>
+            <div class="timeline-tracks" id="timeline-tracks"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="help-tooltip" class="help-tooltip hidden">
+    Press TAB to toggle properties panel
+  </div>
+  
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

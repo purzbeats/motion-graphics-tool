@@ -1,0 +1,62 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text
+
+# Video files
+*.mp4 binary
+*.webm binary
+*.avi binary
+*.mov binary
+
+# Audio files
+*.mp3 binary
+*.wav binary
+*.ogg binary
+
+# Fonts
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+
+# Archives
+*.tar binary
+*.gz binary
+*.zip binary
+*.7z binary
+
+# Documents
+*.pdf binary
+
+# TypeScript and JavaScript
+*.ts text
+*.js text
+*.json text
+*.md text
+
+# CSS
+*.css text
+*.scss text
+*.sass text
+*.less text
+
+# HTML
+*.html text
+
+# Configuration files
+*.yml text
+*.yaml text
+*.toml text
+*.ini text
+
+# Lock files
+package-lock.json binary
+yarn.lock text

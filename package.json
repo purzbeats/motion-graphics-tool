@@ -1,0 +1,46 @@
+{
+  "name": "motion-graphics-tool",
+  "version": "1.0.0",
+  "description": "Professional keyframe-based motion graphics tool with sleek timeline and video export",
+  "type": "module",
+  "keywords": [
+    "motion-graphics",
+    "animation",
+    "keyframe",
+    "timeline",
+    "video-export",
+    "canvas",
+    "typescript",
+    "web-animation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/motion-graphics-tool.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/motion-graphics-tool/issues"
+  },
+  "homepage": "https://github.com/yourusername/motion-graphics-tool#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "serve": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10"
+  },
+  "dependencies": {
+    "gsap": "^3.12.4"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
